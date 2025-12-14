@@ -19,7 +19,7 @@ class RequestBuilder<Response> {
     return this;
   }
   withBody(value: string): RequestBuilder<Response> {
-    this.body = this.body;
+    this.body = value;
     return this;
   }
   async exec(): Promise<Response> {
